@@ -10,8 +10,8 @@ The plugin's source, documentation and release history live in [whats360-api/wha
 |---|---|
 | Version | 1.5.23 |
 | Package | `pkg_whats360_order_alerts-1.5.23.zip` |
-| Size | 163,436 bytes |
-| SHA-256 | `d87e5255eea55d7d1b39623a81e6f1dca93e51ec0419fd16b847c3c743ee4b5d` |
+| Size | 162,824 bytes |
+| SHA-256 | `b12b97bf8e2e7aaf6fa13d3b2de393a996e795959962d925ba6439106c2f8c63` |
 | Platform | Joomla 5 and 6, with HikaShop |
 | Licence | GNU General Public License, version 2 or later |
 
