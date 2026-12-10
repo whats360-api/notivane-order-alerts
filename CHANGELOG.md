@@ -7,7 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Dat
 ## [1.5.23] - December 9, 2026
 
 ### Added
-- `pkg_whats360_order_alerts-1.5.23.zip`, 163,436 bytes, SHA-256 `d87e5255eea55d7d1b39623a81e6f1dca93e51ec0419fd16b847c3c743ee4b5d`. It is the asset of GitHub Release v1.5.23 in the development repository, unchanged.
+- `pkg_whats360_order_alerts-1.5.23.zip`, 162,824 bytes, SHA-256 `b12b97bf8e2e7aaf6fa13d3b2de393a996e795959962d925ba6439106c2f8c63`. It is the asset of GitHub Release v1.5.23 in the development repository, and the same file GitHub Pages serves.
 - `README.md`, `LICENSE`, `CHANGELOG.md`, `SECURITY.md` and `index.html`, so the repository explains itself and its GitHub Pages home page loads instead of answering 404.
 
 ### Changed
